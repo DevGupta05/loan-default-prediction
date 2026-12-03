@@ -42,7 +42,7 @@ Accuracy, Precision, Recall, F1-score and Confusion Matrix.
 
 ## Links
 - Dataset: https://www.kaggle.com/datasets/wordsforthewise/lending-club
-- Kaggle Notebook: INSERT_YOUR_KAGGLE_NOTEBOOK_LINK
+- Kaggle Notebook: https://www.kaggle.com/code/devgupta16005/loan-default-prediction/edit
 
 ## Project Report
 The detailed project report is available in this repository.
